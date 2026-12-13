@@ -18,6 +18,11 @@ export default {
       label: 'Troubleshooting',
       items: [
         { type: 'doc', id: 'troubleshooting/index', label: 'Overview' },
+        {
+    type: 'doc',
+    id: 'troubleshooting/import-missing-columns',
+    label: 'Fix missing required CSV columns',
+  },
       ],
     },
   ],
