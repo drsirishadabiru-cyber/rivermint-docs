@@ -1,0 +1,4 @@
+id,type,title,customer_summary
+RM-201,enhancement,Filter archived reports,You can now include archived reports in search results.
+RM-202,fix,Restore export column order,"When you export a report, columns now match the order shown on screen."
+RM-203,known_issue,Preview truncates long names,The export preview can truncate long report names. The exported file contains the full names.
